@@ -11,7 +11,7 @@ Module 6: Create and configure Group Policy Objects in Active Directory - https:
 Module 7: Implement Group Policy Objects - https://learn.microsoft.com/en-us/training/modules/implement-group-policy-objects/<br>
 Module 8: Manage advanced features of AD DS - https://learn.microsoft.com/en-us/training/modules/manage-advanced-features-of-ad-ds/<br>
 
-### Lab 01 – Implementing identity services and Group Policy
+### Lab 01 – Implementing identity services and Group Policy (~45 Minutes)
 
 ## Learning Path 2: Manage Windows Server instances and workloads in a hybrid environment – ILT PPT Module 2 - https://learn.microsoft.com/en-us/training/paths/manage-windows-server-instances-workloads-hybrid-environment/
 
@@ -27,7 +27,7 @@ Module 9: Automate the configuration of Windows Server IaaS Virtual Machines - h
 Module 10: Enforce VM security configuration with Azure Machine Configuration - https://learn.microsoft.com/en-us/training/modules/enforce-vm-security-machine-configuration/<br>
 Module 11: Explore Azure Automation with DevOps - https://learn.microsoft.com/en-us/training/modules/explore-azure-automation-devops/<br>
 
-### Lab 02 – Managing Windows Server
+### Lab 02 – Managing Windows Server (~45 Minutes)
 
 ## Learning Path 3: Manage virtual machines - ILT PPT Module 3 - https://learn.microsoft.com/en-us/training/paths/manage-virtual-machines/
 
@@ -42,9 +42,9 @@ Module 8: Implement Windows Server IaaS VM IP addressing and routing - https://l
 Module 9: Implement Windows Server IaaS VM network security - https://learn.microsoft.com/en-us/training/modules/implement-windows-server-iaas-virtual-machine-network-security/<br>
 Module 10 - Administer and manage Windows Server IaaS Virtual Machine remotely - https://learn.microsoft.com/en-us/training/modules/administer-manage-windows-server-iaas-virtual-machine-remotely/<br>
 
-### Lab 03 – Implementing and configuring virtualization in Windows Server
+### Lab 03 – Implementing and configuring virtualization in Windows Server (~60 Minutes)
 
-## Learning Path 4: Implement and manage an on-premises and hybrid networking infrastructure - ILT PPT Module 7 - https://learn.microsoft.com/en-us/training/paths/implement-manage-premises-hybrid-networking-infrastructure/
+## Learning Path 4: Implement and manage an on-premises and hybrid networking infrastructure - ILT PPT Module 4 - https://learn.microsoft.com/en-us/training/paths/implement-manage-premises-hybrid-networking-infrastructure/
 
 Module 1: Implement Windows Server DNS- https://learn.microsoft.com/en-us/training/modules/implement-windows-server-dns/<br>
 Module 2: Implement DNS for Windows Server IaaS VMs - https://learn.microsoft.com/en-us/training/modules/implement-dns-for-windows-server-iaas-virtual-machines/<br>
@@ -53,7 +53,7 @@ Module 4: Deploy and manage DHCP - https://learn.microsoft.com/en-us/training/mo
 Module 5: Implement IP Address Management - https://learn.microsoft.com/en-us/training/modules/implement-ip-address-management/br>
 Module 6: Implement Windows Server IaaS VM IP addressing and routing - https://learn.microsoft.com/en-us/training/modules/implement-windows-server-iaas-virtual-machine-ip-addressing-routing/<br>
 
-### Lab 04 – Implementing and configuring network infrastructure services in Windows Server
+### Lab 04 – Implementing and configuring network infrastructure services in Windows Server (~60 Minutes)
 
 ## Learning Path 5: Manage storage and file services - ILT PPT Module 5 - https://learn.microsoft.com/en-us/training/paths/manage-storage-file-services/
 
@@ -64,8 +64,8 @@ Module 4: Implement Windows Server Data Deduplication - https://learn.microsoft.
 Module 5: Implement Windows Server iSCSI - https://learn.microsoft.com/en-us/training/modules/implement-windows-server-iscsi/br>
 Module 6: Implement Windows Server Storage Replica - https://learn.microsoft.com/en-us/training/modules/implement-windows-server-storage-replica/<br>
 
-### Lab 05 – Implementing Azure File Sync
-### Lab 06 – Implementing storage solutions in Windows Server
+### Lab 05 – Implementing Azure File Sync (~60 Minutes)
+### Lab 06 – Implementing storage solutions in Windows Server (~60 Minutes)
 
 ## Learning Path 6: Secure Windows Server infrastructure - ILT PPT Module 6 - https://learn.microsoft.com/en-us/training/paths/secure-windows-server-infrastructure/
 
@@ -79,7 +79,7 @@ Module 7: Secure Windows Server user accounts - https://learn.microsoft.com/en-u
 Module 8: Manage security controls for identity and access - https://learn.microsoft.com/en-us/training/modules/manage-security-controls-identity-access/<br>
 Module 9: Security monitoring and governance - https://learn.microsoft.com/en-us/training/modules/security-monitoring-and-governance/<br>
 
-### Lab 07 – Configuring security in Windows Server
+### Lab 07 – Configuring security in Windows Server (~60 Minutes)
 
 ## Learning Path 7: Monitor and troubleshoot Windows Server environments - ILT PPT Module 7 - https://learn.microsoft.com/en-us/training/paths/monitor-troubleshoot-windows-server-environments/
 
