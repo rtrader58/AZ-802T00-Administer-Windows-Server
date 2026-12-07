@@ -19,7 +19,7 @@ Task 1: Install Windows Admin Center <br>
 Step 4: When the website opens - close it <br>
 
 Task 2: Task 2: Add servers for remote administration <br>
-Step 1: Use the instructions provided by the instuctor to launch the wesbite if the certificate is expired. Use the Contoso\administrator credential in the lab, located under the resources tab, select the box Use these credentials for all connections <br
+Step 1: Use the instructions provided by the instuctor to launch the wesbite if the certificate is expired. Use the Contoso\administrator credential in the lab, located under the resources tab, select the box Use these credentials for all connections <br>
 Step 8: If prompted <br>
 
 Task 3: Configure Windows Admin Center extensions <br>
