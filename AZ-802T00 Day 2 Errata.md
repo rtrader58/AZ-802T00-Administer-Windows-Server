@@ -10,7 +10,8 @@
 ### Exercise 1: Implementing and using remote server administration
 
 Ensure you read the note and uninstall Windows Admin Center <br>
-Here are the steps to unistall Windows Admin Center <br>
+If Required - use these steps to uninstall the Windows Admin Center <br>
+Here are the steps to uninstall Windows Admin Center <br>
 Click Start - Settings <br>
 Click Apps <br>
 Select Windows Admin Center - Select Uninstall <br>
